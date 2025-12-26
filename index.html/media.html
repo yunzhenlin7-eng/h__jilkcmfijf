@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>多媒體展示</title>
+</body>
+    <style>
+        body {
+            text-align: center;
+            padding-top: 100px;
+            padding-bottom: 50px;
+            color: white;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        nav {
+            background-color: rgba(0, 0, 0, 0.8);
+            padding: 15px 20px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav ul li a:hover {
+            color: yellow;
+        }
+
+        .logo {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            display: inline;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px black;
+        }
+
+        h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px black;
+        }
+
+        h3 {
+            font-size: 22px;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px black;
+        }
+
+        video {
+            width: 80%;
+            max-width: 800px;
+            margin: 30px 0;
+            border-radius: 10px;
+        }
+
+        audio {
+            width: 80%;
+            max-width: 600px;
+            margin: 30px 0;
+        }
+    </style>
+
+    <nav>
+        <div class="logo">我的網站</div>
+        <ul>
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="media.html">多媒體</a></li>
+            <li><a href="#contact">聯絡</a></li>
+        </ul>
+    </nav>
+
+    <h1>感受生活的美好</h1>
+    <h2>用心聆聽世界的聲音</h2>
+    <h3>讓音樂與影像說故事</h3>
+
+    <video controls>
+        <source src="your-video.mp4" type="video/mp4">
+        您的瀏覽器不支援影片播放
+    </video>
+
+    <br>
+
+    <audio controls>
+        <source src="your-music.mp3" type="audio/mpeg">
+        您的瀏覽器不支援音樂播放
+    </audio>
+</body>
+</head>
+
+</body>
+</html>
